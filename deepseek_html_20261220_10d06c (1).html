@@ -1,0 +1,3024 @@
+<!DOCTYPE html>
+<html lang="ru" data-palette="pink">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#ff8ec4">
+  <title>CHARACTER ARCHIVE // Анкеты персонажей</title>
+  <style>
+    /* ==========================================================
+       12 ЦВЕТОВЫХ ПАЛИТР
+       ========================================================== */
+    :root,
+    [data-palette="pink"] {
+      --bg-desk: #241922;
+      --bg-panel: #ffe4ef;
+      --bg-card: #ffd1e3;
+      --bg-input: #fff5fa;
+      --text-main: #3a1c2e;
+      --text-muted: #8a5a75;
+      --accent: #ff5fa2;
+      --accent-text: #ffffff;
+      --accent-2: #ffb3d1;
+      --border-dark: #4a1533;
+      --border-light: #ffffff;
+      --header-bg: #ff8ec4;
+      --header-text: #ffffff;
+      --banner-overlay: rgba(58, 28, 46, 0.58);
+      --shadow: 4px 4px 0px #4a1533;
+      --radius: 16px;
+    }
+
+    [data-palette="black"] {
+      --bg-desk: #09090b;
+      --bg-panel: #141417;
+      --bg-card: #1d1d22;
+      --bg-input: #27272f;
+      --text-main: #f4f4f6;
+      --text-muted: #a1a1b5;
+      --accent: #e4e4e7;
+      --accent-text: #111114;
+      --accent-2: #3f3f46;
+      --border-dark: #52525b;
+      --border-light: #71717a;
+      --header-bg: #27272a;
+      --header-text: #f4f4f5;
+      --banner-overlay: rgba(0, 0, 0, 0.72);
+      --shadow: 4px 4px 0px #000000;
+      --radius: 12px;
+    }
+
+    [data-palette="red"] {
+      --bg-desk: #1a0505;
+      --bg-panel: #2b0a0a;
+      --bg-card: #3d0e0e;
+      --bg-input: #4f1414;
+      --text-main: #fff1f1;
+      --text-muted: #e29f9f;
+      --accent: #ef4444;
+      --accent-text: #ffffff;
+      --accent-2: #7f1d1d;
+      --border-dark: #991b1b;
+      --border-light: #dc2626;
+      --header-bg: #b91c1c;
+      --header-text: #ffffff;
+      --banner-overlay: rgba(20, 0, 0, 0.68);
+      --shadow: 4px 4px 0px #450a0a;
+      --radius: 12px;
+    }
+
+    [data-palette="burgundy"] {
+      --bg-desk: #15050a;
+      --bg-panel: #230911;
+      --bg-card: #330f1b;
+      --bg-input: #441525;
+      --text-main: #fdf0f4;
+      --text-muted: #cc90a6;
+      --accent: #be185d;
+      --accent-text: #ffffff;
+      --accent-2: #5c162a;
+      --border-dark: #7c1d36;
+      --border-light: #9f1239;
+      --header-bg: #701a30;
+      --header-text: #fce7f3;
+      --banner-overlay: rgba(24, 3, 10, 0.72);
+      --shadow: 4px 4px 0px #3b0714;
+      --radius: 14px;
+    }
+
+    [data-palette="crimson"] {
+      --bg-desk: #08080a;
+      --bg-panel: #111114;
+      --bg-card: #1b1115;
+      --bg-input: #28161c;
+      --text-main: #f7e8eb;
+      --text-muted: #b88d97;
+      --accent: #dc2626;
+      --accent-text: #ffffff;
+      --accent-2: #4c0519;
+      --border-dark: #7f1d1d;
+      --border-light: #b91c1c;
+      --header-bg: #2a0b10;
+      --header-text: #fca5a5;
+      --banner-overlay: rgba(10, 2, 4, 0.78);
+      --shadow: 4px 4px 0px #000000;
+      --radius: 8px;
+    }
+
+    [data-palette="grunge"] {
+      --bg-desk: #111013;
+      --bg-panel: #18161c;
+      --bg-card: #221f29;
+      --bg-input: #2a2633;
+      --text-main: #eae4f2;
+      --text-muted: #a396b8;
+      --accent: #b899d4;
+      --accent-text: #160f1e;
+      --accent-2: #4a3b5e;
+      --border-dark: #8a70a6;
+      --border-light: #3a3248;
+      --header-bg: #23202b;
+      --header-text: #d9c8ec;
+      --banner-overlay: rgba(15, 13, 18, 0.68);
+      --shadow: 4px 4px 0px #000000;
+      --radius: 6px;
+    }
+
+    [data-palette="lavender"] {
+      --bg-desk: #1d1729;
+      --bg-panel: #efe9fb;
+      --bg-card: #e2d7f7;
+      --bg-input: #f8f4ff;
+      --text-main: #2c1d42;
+      --text-muted: #6f5894;
+      --accent: #8b5cf6;
+      --accent-text: #ffffff;
+      --accent-2: #cabdf2;
+      --border-dark: #422a6b;
+      --border-light: #ffffff;
+      --header-bg: #a78bfa;
+      --header-text: #ffffff;
+      --banner-overlay: rgba(34, 20, 58, 0.6);
+      --shadow: 4px 4px 0px #3c2663;
+      --radius: 16px;
+    }
+
+    [data-palette="midnight"] {
+      --bg-desk: #07101e;
+      --bg-panel: #0f1d33;
+      --bg-card: #162947;
+      --bg-input: #1e365c;
+      --text-main: #e6f0ff;
+      --text-muted: #8fb0d8;
+      --accent: #38bdf8;
+      --accent-text: #041524;
+      --accent-2: #1e4b7a;
+      --border-dark: #2b5c94;
+      --border-light: #38bdf8;
+      --header-bg: #172c4d;
+      --header-text: #bae6fd;
+      --banner-overlay: rgba(4, 12, 26, 0.74);
+      --shadow: 4px 4px 0px #030914;
+      --radius: 12px;
+    }
+
+    [data-palette="teal"] {
+      --bg-desk: #051c1e;
+      --bg-panel: #0c2e30;
+      --bg-card: #133e42;
+      --bg-input: #1b5056;
+      --text-main: #e0f7f8;
+      --text-muted: #86c4c8;
+      --accent: #14b8a6;
+      --accent-text: #021a18;
+      --accent-2: #1f6f6b;
+      --border-dark: #247f79;
+      --border-light: #2dd4bf;
+      --header-bg: #115e59;
+      --header-text: #ccfbf1;
+      --banner-overlay: rgba(4, 22, 24, 0.68);
+      --shadow: 4px 4px 0px #031112;
+      --radius: 12px;
+    }
+
+    [data-palette="emerald"] {
+      --bg-desk: #d6e8be;
+      --bg-panel: #ffffff;
+      --bg-card: #f4f9ec;
+      --bg-input: #ffffff;
+      --text-main: #2f3827;
+      --text-muted: #5e7d34;
+      --accent: #7cb82f;
+      --accent-text: #ffffff;
+      --accent-2: #cde3a6;
+      --border-dark: #7cb82f;
+      --border-light: #d9e8c0;
+      --header-bg: #8dc63f;
+      --header-text: #ffffff;
+      --banner-overlay: rgba(35, 58, 12, 0.55);
+      --shadow: 3px 3px 0px #a6c977;
+      --radius: 6px;
+    }
+
+    [data-palette="amber"] {
+      --bg-desk: #1f1708;
+      --bg-panel: #2b210d;
+      --bg-card: #3b2d13;
+      --bg-input: #4d3b1a;
+      --text-main: #fff8e6;
+      --text-muted: #d4b475;
+      --accent: #f59e0b;
+      --accent-text: #1f1300;
+      --accent-2: #785212;
+      --border-dark: #9c6b1b;
+      --border-light: #fbbf24;
+      --header-bg: #b45309;
+      --header-text: #fef3c7;
+      --banner-overlay: rgba(24, 16, 4, 0.7);
+      --shadow: 4px 4px 0px #120c02;
+      --radius: 12px;
+    }
+
+    [data-palette="mono"] {
+      --bg-desk: #18181b;
+      --bg-panel: #f4f4f5;
+      --bg-card: #e4e4e7;
+      --bg-input: #ffffff;
+      --text-main: #18181b;
+      --text-muted: #52525b;
+      --accent: #3f3f46;
+      --accent-text: #ffffff;
+      --accent-2: #a1a1aa;
+      --border-dark: #27272a;
+      --border-light: #ffffff;
+      --header-bg: #52525b;
+      --header-text: #ffffff;
+      --banner-overlay: rgba(15, 15, 18, 0.62);
+      --shadow: 4px 4px 0px #27272a;
+      --radius: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-desk);
+      color: var(--text-main);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.45;
+      min-height: 100dvh;
+      padding: 12px;
+      background-image: radial-gradient(var(--accent-2) 1px, transparent 1px);
+      background-size: 24px 24px;
+      overflow-x: hidden;
+      touch-action: manipulation;
+      transition: background-color 0.25s ease;
+    }
+
+    .os-window {
+      max-width: 1280px;
+      margin: 0 auto;
+      background: var(--bg-panel);
+      border: 3px solid var(--border-dark);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .os-titlebar {
+      background: var(--header-bg);
+      color: var(--header-text);
+      padding: 8px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px solid var(--border-dark);
+      font-weight: 800;
+      letter-spacing: 1px;
+      font-size: 0.92rem;
+      gap: 8px;
+    }
+
+    .os-controls {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .os-btn-dot {
+      width: 18px;
+      height: 18px;
+      border: 2px solid var(--border-dark);
+      background: var(--bg-input);
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: bold;
+    }
+
+    .site-header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      background: var(--bg-card);
+      border-bottom: 3px solid var(--border-dark);
+    }
+
+    .brand-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      background: var(--accent);
+      color: var(--accent-text);
+      border: 2px solid var(--border-dark);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-weight: 900;
+      font-size: 1.05rem;
+      box-shadow: 2px 2px 0 var(--border-dark);
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    button, .file-label, select, input[type="text"], textarea {
+      font-family: inherit;
+    }
+
+    button, .file-label {
+      cursor: pointer;
+      background: var(--bg-input);
+      color: var(--text-main);
+      border: 2px solid var(--border-dark);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      box-shadow: 2px 2px 0 var(--border-dark);
+      transition: transform 0.08s, box-shadow 0.08s, background 0.15s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-decoration: none;
+      min-height: 38px;
+      user-select: none;
+    }
+
+    button:hover, .file-label:hover {
+      background: var(--accent-2);
+      transform: translate(-1px, -1px);
+      box-shadow: 3px 3px 0 var(--border-dark);
+    }
+
+    button:active, .file-label:active {
+      transform: translate(2px, 2px);
+      box-shadow: 0px 0px 0 var(--border-dark);
+    }
+
+    button.primary {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    button.primary:hover {
+      filter: brightness(1.06);
+    }
+
+    button.danger {
+      background: #dc2626;
+      color: #ffffff;
+    }
+
+    .top-menu {
+      background: var(--accent-2);
+      padding: 10px 18px;
+      border-bottom: 3px solid var(--border-dark);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .view-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .sync-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      background: var(--bg-input);
+      border: 2px solid var(--border-dark);
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .sync-toggle input {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--accent);
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: 245px 1fr 265px;
+      gap: 14px;
+      padding: 14px;
+      background: var(--bg-panel);
+    }
+
+    .panel-box {
+      background: var(--bg-card);
+      border: 2px solid var(--border-dark);
+      border-radius: 12px;
+      padding: 12px;
+      box-shadow: 2px 2px 0 var(--border-dark);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .panel-title {
+      background: var(--bg-input);
+      border: 2px solid var(--border-dark);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-weight: 800;
+      text-align: center;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .char-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 520px;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+
+    .char-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px;
+      background: var(--bg-input);
+      border: 2px solid var(--border-dark);
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.1s, background 0.15s;
+    }
+
+    .char-item:hover {
+      background: var(--accent-2);
+    }
+
+    .char-item.active {
+      outline: 3px solid var(--accent);
+      transform: translateX(2px);
+    }
+
+    .char-item img {
+      width: 44px;
+      height: 44px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--border-dark);
+      flex-shrink: 0;
+      background: var(--bg-card);
+    }
+
+    .char-item-info {
+      overflow: hidden;
+      flex: 1;
+    }
+
+    .char-item-name {
+      font-weight: 800;
+      font-size: 0.88rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .char-item-sub {
+      font-size: 0.72rem;
+      opacity: 0.85;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .profile-card {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 3px solid var(--border-dark);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .banner-area {
+      position: relative;
+      height: 240px;
+      background: #2a1f2d center/cover no-repeat;
+      border-bottom: 3px solid var(--border-dark);
+      display: flex;
+      align-items: flex-end;
+      padding: 18px;
+      overflow: hidden;
+    }
+
+    .banner-area::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, var(--banner-overlay) 15%, transparent 82%);
+      pointer-events: none;
+    }
+
+    .banner-quote {
+      position: relative;
+      z-index: 2;
+      color: #ffffff;
+      font-size: 1.45rem;
+      font-weight: 800;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.85);
+      max-width: 90%;
+      font-style: italic;
+    }
+
+    .profile-header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 16px;
+      align-items: center;
+      border-bottom: 2px dashed var(--border-dark);
+      background: var(--bg-input);
+    }
+
+    .avatar-frame {
+      width: 110px;
+      height: 110px;
+      flex-shrink: 0;
+    }
+
+    .avatar-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 3px solid var(--border-dark);
+      box-shadow: 3px 3px 0 var(--accent);
+      background: var(--bg-card);
+    }
+
+    .profile-title-block {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .profile-name {
+      font-size: 1.7rem;
+      font-weight: 900;
+      line-height: 1.1;
+      color: var(--accent);
+      text-shadow: 1px 1px 0 var(--border-dark);
+      margin-bottom: 4px;
+      word-break: break-word;
+    }
+
+    [data-palette="black"] .profile-name,
+    [data-palette="grunge"] .profile-name,
+    [data-palette="midnight"] .profile-name,
+    [data-palette="teal"] .profile-name,
+    [data-palette="amber"] .profile-name,
+    [data-palette="red"] .profile-name,
+    [data-palette="burgundy"] .profile-name,
+    [data-palette="crimson"] .profile-name {
+      text-shadow: none;
+    }
+
+    .profile-subtitle {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .pill {
+      background: var(--bg-card);
+      border: 2px solid var(--border-dark);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+
+    .profile-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .quick-palette-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      padding: 10px 16px;
+      background: var(--bg-input);
+      border-bottom: 2px solid var(--border-dark);
+    }
+
+    .swatch-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid var(--border-dark);
+      cursor: pointer;
+      box-shadow: 1px 1px 0 var(--border-dark);
+      transition: transform 0.1s;
+    }
+
+    .swatch-dot:hover {
+      transform: scale(1.15);
+    }
+
+    .swatch-dot.active {
+      outline: 3px solid var(--accent);
+      outline-offset: 1px;
+    }
+
+    .badges-section {
+      padding: 14px 16px;
+      border-bottom: 2px solid var(--border-dark);
+      background: var(--bg-card);
+    }
+
+    .badges-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .trait-badge {
+      background: var(--accent);
+      color: var(--accent-text);
+      border: 2px solid var(--border-dark);
+      border-radius: 10px;
+      padding: 6px 12px;
+      font-weight: 800;
+      font-size: 0.84rem;
+      box-shadow: 2px 2px 0 var(--border-dark);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .trait-badge .tag-label {
+      font-size: 0.68rem;
+      opacity: 0.9;
+      text-transform: uppercase;
+      background: rgba(0,0,0,0.22);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+
+    .profile-body {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 14px;
+      padding: 16px;
+    }
+
+    .section-block {
+      background: var(--bg-input);
+      border: 2px solid var(--border-dark);
+      border-radius: 10px;
+      padding: 12px;
+    }
+
+    .section-heading {
+      background: var(--accent-2);
+      color: var(--text-main);
+      border: 2px solid var(--border-dark);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+
+    .bio-text {
+      white-space: pre-wrap;
+      font-size: 0.95rem;
+      word-break: break-word;
+    }
+
+    .interests-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .interest-row {
+      display: flex;
+      border: 2px solid var(--border-dark);
+      border-radius: 6px;
+      overflow: hidden;
+      font-size: 0.82rem;
+    }
+
+    .interest-key {
+      background: var(--accent-2);
+      padding: 4px 8px;
+      font-weight: 800;
+      min-width: 56px;
+      border-right: 2px solid var(--border-dark);
+    }
+
+    .interest-val {
+      padding: 4px 8px;
+      flex: 1;
+      background: var(--bg-panel);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .gallery-slot {
+      aspect-ratio: 1 / 1;
+      border: 2px solid var(--border-dark);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--bg-card);
+      position: relative;
+      cursor: pointer;
+    }
+
+    .gallery-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.2s;
+    }
+
+    .gallery-slot:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-empty {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      text-align: center;
+      padding: 4px;
+    }
+
+    .music-player {
+      background: var(--bg-input);
+      border: 2px solid var(--border-dark);
+      border-radius: 8px;
+      padding: 8px;
+      font-family: monospace;
+      font-size: 0.8rem;
+    }
+
+    .eq-bars {
+      display: flex;
+      gap: 3px;
+      height: 18px;
+      align-items: flex-end;
+      margin: 6px 0;
+    }
+
+    .eq-bar {
+      flex: 1;
+      background: var(--accent);
+      border: 1px solid var(--border-dark);
+      height: 40%;
+      animation: eqPulse 1s infinite alternate ease-in-out;
+    }
+
+    .eq-bar:nth-child(2) { animation-delay: 0.2s; height: 85%; }
+    .eq-bar:nth-child(3) { animation-delay: 0.4s; height: 55%; }
+    .eq-bar:nth-child(4) { animation-delay: 0.1s; height: 95%; }
+    .eq-bar:nth-child(5) { animation-delay: 0.3s; height: 65%; }
+
+    @keyframes eqPulse {
+      from { height: 20%; }
+      to { height: 95%; }
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+      padding: 14px;
+      background: var(--bg-panel);
+    }
+
+    .catalog-card {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 3px solid var(--border-dark);
+      border-radius: 20px;
+      padding: 12px;
+      box-shadow: var(--shadow);
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      cursor: pointer;
+      transition: transform 0.12s;
+      position: relative;
+    }
+
+    .catalog-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .catalog-card img {
+      width: 82px;
+      height: 94px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 2px solid var(--border-dark);
+      flex-shrink: 0;
+    }
+
+    .catalog-card-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .catalog-card-quote {
+      background: var(--bg-input);
+      border: 2px solid var(--border-dark);
+      border-radius: 10px;
+      padding: 8px;
+      font-size: 0.8rem;
+      min-height: 62px;
+      font-style: italic;
+      margin-top: 6px;
+      word-break: break-word;
+    }
+
+    .catalog-share-btn {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      padding: 3px 6px;
+      font-size: 0.72rem;
+      min-height: 26px;
+      box-shadow: 1px 1px 0 var(--border-dark);
+      background: var(--bg-input);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+      z-index: 999;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-window {
+      width: 100%;
+      max-width: 780px;
+      max-height: 94dvh;
+      background: var(--bg-panel);
+      color: var(--text-main);
+      border: 3px solid var(--border-dark);
+      border-radius: var(--radius);
+      box-shadow: 6px 6px 0 #000;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .modal-body {
+      padding: 14px;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-weight: 800;
+      font-size: 0.82rem;
+    }
+
+    input[type="text"], textarea, select {
+      width: 100%;
+      background: var(--bg-input);
+      color: var(--text-main);
+      border: 2px solid var(--border-dark);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.92rem;
+    }
+
+    textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 8px;
+      padding: 6px;
+      background: var(--bg-input);
+      border: 2px solid var(--border-dark);
+      border-radius: 8px;
+    }
+
+    .palette-option {
+      border: 2px solid var(--border-dark);
+      border-radius: 8px;
+      padding: 6px 8px;
+      cursor: pointer;
+      background: var(--bg-card);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.76rem;
+      font-weight: 800;
+    }
+
+    .palette-option.selected {
+      outline: 3px solid var(--accent);
+    }
+
+    .palette-dots {
+      display: flex;
+      gap: 4px;
+    }
+
+    .palette-dots span {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.4);
+    }
+
+    .chip-selector {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      max-height: 125px;
+      overflow-y: auto;
+      padding: 6px;
+      background: var(--bg-input);
+      border: 2px solid var(--border-dark);
+      border-radius: 8px;
+    }
+
+    .chip-opt {
+      padding: 5px 9px;
+      border: 2px solid var(--border-dark);
+      border-radius: 6px;
+      background: var(--bg-card);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .chip-opt.selected {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .image-upload-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .preview-thumb {
+      width: 56px;
+      height: 56px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid var(--border-dark);
+      background: var(--bg-card);
+    }
+
+    .site-footer {
+      background: var(--bg-card);
+      border-top: 3px solid var(--border-dark);
+      padding: 12px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--accent);
+      color: var(--accent-text);
+      border: 2px solid var(--border-dark);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 0.85rem;
+      box-shadow: 3px 3px 0 var(--border-dark);
+      z-index: 1200;
+      transition: transform 0.25s ease;
+      max-width: 92vw;
+      text-align: center;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .share-note {
+      font-size: 0.82rem;
+      background: var(--bg-input);
+      border: 2px dashed var(--border-dark);
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+
+    /* ==========================================================
+       АДАПТИВНОСТЬ ПОД ТЕЛЕФОНЫ
+       ========================================================== */
+    @media (max-width: 980px) {
+      .main-grid {
+        grid-template-columns: 1fr;
+        padding: 10px;
+        gap: 10px;
+      }
+
+      .char-list {
+        flex-direction: row;
+        overflow-x: auto;
+        max-height: none;
+        padding-bottom: 6px;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .char-item {
+        min-width: 155px;
+        flex-shrink: 0;
+      }
+
+      .profile-body {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 5px;
+        background-size: 18px 18px;
+      }
+
+      .os-titlebar {
+        font-size: 0.78rem;
+        padding: 6px 10px;
+      }
+
+      .site-header {
+        padding: 10px;
+        gap: 8px;
+      }
+
+      .brand-logo {
+        padding: 6px 10px;
+        font-size: 0.92rem;
+      }
+
+      .toolbar {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+      }
+
+      .toolbar button, .toolbar .file-label {
+        width: 100%;
+        padding: 9px 8px;
+        font-size: 0.8rem;
+      }
+
+      .top-menu {
+        padding: 8px 10px;
+      }
+
+      .view-tabs {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      input[type="text"], textarea, select {
+        font-size: 16px;
+      }
+
+      .banner-area {
+        height: 175px;
+        padding: 12px;
+      }
+
+      .banner-quote {
+        font-size: 1.05rem;
+      }
+
+      .profile-header {
+        padding: 12px;
+        gap: 10px;
+      }
+
+      .profile-name {
+        font-size: 1.35rem;
+      }
+
+      .avatar-frame {
+        width: 82px;
+        height: 82px;
+      }
+
+      .profile-actions {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .profile-actions button {
+        flex: 1;
+        min-width: 120px;
+      }
+
+      .badges-section, .quick-palette-bar {
+        padding: 10px 12px;
+      }
+
+      .profile-body {
+        padding: 10px;
+        gap: 10px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .catalog-grid {
+        grid-template-columns: 1fr;
+        padding: 10px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .modal-backdrop {
+        padding: 4px;
+      }
+
+      .modal-window {
+        max-height: 96dvh;
+      }
+
+      .modal-body {
+        padding: 10px;
+      }
+
+      .palette-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .site-footer {
+        padding: 10px 12px;
+        font-size: 0.76rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="os-window" id="osWindow">
+  <div class="os-titlebar">
+    <span>💾 CHARACTER ARCHIVE OS // SHARE LINKS + 12 PALETTES</span>
+    <div class="os-controls">
+      <span class="os-btn-dot">_</span>
+      <span class="os-btn-dot">□</span>
+      <span class="os-btn-dot">×</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="brand-box">
+      <div class="brand-logo">Darkmountain</div>
+      <div>
+        <div style="font-weight:900; font-size:1rem;">АРХИВ ПЕРСОНАЖЕЙ</div>
+        <div style="font-size:0.76rem; color:var(--text-muted);">Анкеты • MBTI • Иннеаграмма • Галерея • Ссылки</div>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <button class="primary" onclick="openEditor()">➕ Добавить героя</button>
+      <button onclick="downloadStandaloneHTML()" title="Сохранить автономный HTML со всеми фото">💾 Скачать HTML</button>
+      <button onclick="exportJSON()">📤 Экспорт JSON</button>
+      <label class="file-label" title="Загрузить сохранённый JSON">
+        📥 Импорт JSON
+        <input type="file" accept=".json" onchange="importJSON(event)" class="hidden">
+      </label>
+    </div>
+  </header>
+
+  <div class="top-menu">
+    <div class="view-tabs">
+      <button class="tab-btn active" id="tabProfile" onclick="switchView('profile')">📋 Анкета</button>
+      <button class="tab-btn" id="tabCatalog" onclick="switchView('catalog')">🗂 Каталог (<span id="charCount">0</span>)</button>
+    </div>
+
+    <label class="sync-toggle" title="Окрашивать весь фон сайта под палитру выбранного персонажа">
+      <input type="checkbox" id="syncBgCheckbox" checked onchange="handleSyncBgChange()">
+      Фон сайта под цвет героя
+    </label>
+  </div>
+
+  <div id="profileView" class="main-grid">
+    <aside class="panel-box">
+      <div class="panel-title">📁 Меню каталога</div>
+      <div class="char-list" id="sidebarCharList"></div>
+      <button class="primary" onclick="openEditor()" style="width:100%;">+ Новый герой</button>
+
+      <div class="panel-box" style="margin-top:4px;">
+        <div style="font-weight:800; font-size:0.82rem;">🔍 Фильтр по MBTI</div>
+        <select id="mbtiFilter" onchange="renderAll()">
+          <option value="">Все типы MBTI</option>
+        </select>
+      </div>
+    </aside>
+
+    <main id="activeProfileContainer"></main>
+
+    <aside style="display:flex; flex-direction:column; gap:12px;">
+      <div class="panel-box">
+        <div class="panel-title">🎵 MEMI-AMP Плеер</div>
+        <div class="music-player">
+          <div style="display:flex; justify-content:space-between;">
+            <span id="playerTrack">TIK TOK - KESHA</span>
+            <span>00:42</span>
+          </div>
+          <div class="eq-bars">
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+          </div>
+          <div style="font-size:0.72rem; color:var(--text-muted);">Vibe status: ON AIR</div>
+        </div>
+      </div>
+
+      <div class="panel-box" id="rightInfoPanel"></div>
+
+      <div class="panel-box" style="background:var(--bg-input);">
+        <div class="panel-title">🔗 Как открыть на другом устройстве</div>
+        <p style="font-size:0.8rem; color:var(--text-muted);">
+          Нажмите <b>«🔗 Ссылка»</b> на анкете героя — данные и фото упакуются прямо в ссылку. Если сайт выложен в интернете (Neocities, GitHub Pages, Netlify Drop), ссылка сразу откроется на телефоне или ноутбуке.
+        </p>
+      </div>
+    </aside>
+  </div>
+
+  <div id="catalogView" class="catalog-grid hidden"></div>
+
+  <footer class="site-footer">
+    <div><b>Нижнее меню:</b> Character Archive • Mobile Ready • Share Links</div>
+    <div>Контактная информация / © <span id="yearSpan"></span> Darkmountain</div>
+  </footer>
+</div>
+
+<!-- Модальное окно редактора -->
+<div class="modal-backdrop" id="editorModal">
+  <div class="modal-window">
+    <div class="os-titlebar">
+      <span id="modalTitle">✨ Анкета персонажа</span>
+      <button onclick="closeEditor()" style="padding:2px 8px; box-shadow:none; min-height:28px;">✕</button>
+    </div>
+
+    <div class="modal-body">
+      <input type="hidden" id="editId">
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Имя персонажа / Никнейм *</label>
+          <input type="text" id="fName" placeholder="Например: Marek • The Crown">
+        </div>
+        <div class="form-group">
+          <label>Фандом / Подзаголовок</label>
+          <input type="text" id="fSubtitle" placeholder="Original Character • Dark Fantasy">
+        </div>
+
+        <div class="form-group full">
+          <label>Цитата на баннере</label>
+          <input type="text" id="fQuote" placeholder="«Всё ещё ждёшь того мальчика...»">
+        </div>
+
+        <div class="form-group full">
+          <label>🎨 Цветовая палитра анкеты (12 вариантов)</label>
+          <div class="palette-grid" id="paletteSelectorGrid"></div>
+          <input type="hidden" id="fPalette" value="pink">
+        </div>
+
+        <div class="form-group">
+          <label>📷 Аватар</label>
+          <div class="image-upload-row">
+            <img id="avatarPreview" class="preview-thumb" src="" alt="">
+            <input type="file" accept="image/*" onchange="handleImageUpload(event, 'avatar')">
+            <button type="button" onclick="clearImage('avatar')">Убрать</button>
+          </div>
+          <input type="hidden" id="fAvatar">
+        </div>
+
+        <div class="form-group">
+          <label>🖼 Баннер</label>
+          <div class="image-upload-row">
+            <img id="bannerPreview" class="preview-thumb" style="width:92px;" src="" alt="">
+            <input type="file" accept="image/*" onchange="handleImageUpload(event, 'banner')">
+            <button type="button" onclick="clearImage('banner')">Убрать</button>
+          </div>
+          <input type="hidden" id="fBanner">
+        </div>
+
+        <div class="form-group full">
+          <label>🧠 MBTI</label>
+          <div class="chip-selector" id="mbtiSelector"></div>
+          <input type="hidden" id="fMbti">
+        </div>
+
+        <div class="form-group full">
+          <label>🔮 Иннеаграмма</label>
+          <div class="chip-selector" id="enneagramSelector"></div>
+          <input type="hidden" id="fEnneagram">
+        </div>
+
+        <div class="form-group">
+          <label>⚖️ Мировоззрение (D&D)</label>
+          <select id="fAlignment">
+            <option value="">— Не выбрано —</option>
+            <option>Lawful Good</option>
+            <option>Neutral Good</option>
+            <option>Chaotic Good</option>
+            <option>Lawful Neutral</option>
+            <option>True Neutral</option>
+            <option>Chaotic Neutral</option>
+            <option>Lawful Evil</option>
+            <option>Neutral Evil</option>
+            <option>Chaotic Evil</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>🌡 Темперамент / Архетип</label>
+          <select id="fTemperament">
+            <option value="">— Не выбрано —</option>
+            <option>Меланхолик</option>
+            <option>Сангвиник</option>
+            <option>Холерик</option>
+            <option>Флегматик</option>
+            <option>Интуит / Идеалист</option>
+            <option>Мастер / Стратег</option>
+            <option>Бунтарь / Искатель</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>♈ Знак зодиака</label>
+          <select id="fZodiac">
+            <option value="">— Не выбрано —</option>
+            <option>Овен</option><option>Телец</option><option>Близнецы</option>
+            <option>Рак</option><option>Лев</option><option>Дева</option>
+            <option>Весы</option><option>Скорпион</option><option>Стрелец</option>
+            <option>Козерог</option><option>Водолей</option><option>Рыбы</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>💖 Язык любви</label>
+          <select id="fLoveLang">
+            <option value="">— Не выбрано —</option>
+            <option>Слова поддержки</option>
+            <option>Время вместе</option>
+            <option>Подарки</option>
+            <option>Помощь и забота</option>
+            <option>Прикосновения</option>
+          </select>
+        </div>
+
+        <div class="form-group full">
+          <label>📝 Основной текст анкеты</label>
+          <textarea id="fBio" placeholder="Характер, история, внешность, привычки..."></textarea>
+        </div>
+
+        <div class="form-group full">
+          <label>⚠️ Контент-предупреждения (CW / TW)</label>
+          <input type="text" id="fCw" placeholder="angst, psychological themes, slow burn">
+        </div>
+
+        <div class="form-group">
+          <label>🏷 Интересы (через запятую)</label>
+          <input type="text" id="fInterests" placeholder="кофе, ночные прогулки, старые книги">
+        </div>
+
+        <div class="form-group">
+          <label>📅 Год создания / Established</label>
+          <input type="text" id="fEstablished" placeholder="2021">
+        </div>
+
+        <div class="form-group full">
+          <label>🖼 Галерея (до 6 фото)</label>
+          <div class="form-grid" id="galleryUploadGrid" style="grid-template-columns: repeat(3, 1fr);"></div>
+        </div>
+      </div>
+    </div>
+
+    <div style="padding:10px 14px; border-top:2px solid var(--border-dark); display:flex; justify-content:space-between; gap:8px; background:var(--bg-card); flex-wrap:wrap;">
+      <button class="danger" id="deleteBtn" onclick="deleteCurrentChar()">🗑 Удалить</button>
+      <div style="display:flex; gap:8px; margin-left:auto;">
+        <button onclick="closeEditor()">Отмена</button>
+        <button class="primary" onclick="saveCharacter()">💾 Сохранить</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Модальное окно сохранения HTML -->
+<div class="modal-backdrop" id="saveModal">
+  <div class="modal-window" style="max-width:520px;">
+    <div class="os-titlebar">
+      <span>💾 Сохранение сайта</span>
+      <button onclick="closeSaveModal()" style="padding:2px 8px; box-shadow:none; min-height:28px;">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="font-size:0.9rem;">
+        Файл <b>my-character-site.html</b> готов! Внутри все ваши персонажи, палитры и фотографии.
+      </p>
+      <div style="display:flex; flex-direction:column; gap:8px; margin-top:6px;">
+        <button class="primary" onclick="triggerHTMLDownload()">⬇️ Скачать файл my-character-site.html</button>
+        <button onclick="openStandalonePreview()">🌐 Открыть в новой вкладке</button>
+        <button onclick="copyStandaloneCode()">📋 Скопировать HTML-код в буфер</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Модальное окно шаринга ссылкой -->
+<div class="modal-backdrop" id="shareModal">
+  <div class="modal-window" style="max-width:600px;">
+    <div class="os-titlebar">
+      <span>🔗 Ссылка на анкету персонажа</span>
+      <button onclick="closeShareModal()" style="padding:2px 8px; box-shadow:none; min-height:28px;">✕</button>
+    </div>
+    <div class="modal-body">
+      <div id="shareLocalWarning" class="share-note hidden" style="border-color:#d97706;">
+        ⚠️ <b>Сейчас сайт открыт как локальный файл (`file://`).</b><br>
+        Чтобы ссылка открывалась на телефоне или ноутбуке, выложите этот HTML-файл на любой бесплатный хостинг (например, <b>Netlify Drop</b> или <b>Neocities</b>), а затем снова нажмите «Скопировать ссылку». Либо передайте сам файл через кнопку «Скачать HTML».
+      </div>
+
+      <div id="shareSizeWarning" class="share-note hidden" style="border-color:#d97706;">
+        ⚠️ Ссылка получилась очень длинной из-за большого количества фото. Некоторые мессенджеры могут её обрезать. Для максимальной надёжности используйте короткую ссылку (если сайт в сети) или отправьте HTML-файл.
+      </div>
+
+      <div class="form-group">
+        <label>Готовая ссылка на анкету:</label>
+        <textarea id="shareLinkOutput" rows="3" readonly style="font-size:0.8rem; word-break:break-all;"></textarea>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <button class="primary" onclick="copyShareLink()">📋 Скопировать ссылку</button>
+        <button onclick="openShareLinkPreview()">🌐 Открыть ссылку в новой вкладке</button>
+        <button onclick="copyShortShareLink()">🔖 Скопировать короткую ссылку (только ID героя)</button>
+      </div>
+
+      <p style="font-size:0.78rem; color:var(--text-muted);">
+        💡 Полная ссылка содержит сжатую анкету и уменьшенные копии фото прямо внутри URL. При открытии на другом устройстве герой автоматически появится в архиве и откроется для чтения.
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toastBox"></div>
+
+<!-- ==========================================================
+     ВСТРОЕННАЯ БИБЛИОТЕКА LZ-STRING ДЛЯ СЖАТИЯ ССЫЛОК
+     ========================================================== -->
+<script>
+  var LZString = (function() {
+    var f = String.fromCharCode;
+    var keyStrUriSafe = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+-$";
+    var baseReverseDic = {};
+
+    function getBaseValue(alphabet, character) {
+      if (!baseReverseDic[alphabet]) {
+        baseReverseDic[alphabet] = {};
+        for (var i = 0; i < alphabet.length; i++) {
+          baseReverseDic[alphabet][alphabet.charAt(i)] = i;
+        }
+      }
+      return baseReverseDic[alphabet][character];
+    }
+
+    var LZString = {
+      compressToEncodedURIComponent: function(input) {
+        if (input == null) return "";
+        return LZString._compress(input, 6, function(a) { return keyStrUriSafe.charAt(a); });
+      },
+      decompressFromEncodedURIComponent: function(input) {
+        if (input == null) return "";
+        if (input == "") return null;
+        input = input.replace(/ /g, "+");
+        return LZString._decompress(input.length, 32, function(index) {
+          return getBaseValue(keyStrUriSafe, input.charAt(index));
+        });
+      },
+      _compress: function(uncompressed, bitsPerChar, getCharFromInt) {
+        if (uncompressed == null) return "";
+        var i, value,
+          context_dictionary = {},
+          context_dictionaryToCreate = {},
+          context_c = "",
+          context_wc = "",
+          context_w = "",
+          context_enlargeIn = 2,
+          context_dictSize = 3,
+          context_numBits = 2,
+          context_data = [],
+          context_data_val = 0,
+          context_data_position = 0,
+          ii;
+
+        for (ii = 0; ii < uncompressed.length; ii += 1) {
+          context_c = uncompressed.charAt(ii);
+          if (!Object.prototype.hasOwnProperty.call(context_dictionary, context_c)) {
+            context_dictionary[context_c] = context_dictSize++;
+            context_dictionaryToCreate[context_c] = true;
+          }
+          context_wc = context_w + context_c;
+          if (Object.prototype.hasOwnProperty.call(context_dictionary, context_wc)) {
+            context_w = context_wc;
+          } else {
+            if (Object.prototype.hasOwnProperty.call(context_dictionaryToCreate, context_w)) {
+              if (context_w.charCodeAt(0) < 256) {
+                for (i = 0; i < context_numBits; i++) {
+                  context_data_val = (context_data_val << 1);
+                  if (context_data_position == bitsPerChar - 1) {
+                    context_data_position = 0;
+                    context_data.push(getCharFromInt(context_data_val));
+                    context_data_val = 0;
+                  } else {
+                    context_data_position++;
+                  }
+                }
+                value = context_w.charCodeAt(0);
+                for (i = 0; i < 8; i++) {
+                  context_data_val = (context_data_val << 1) | (value & 1);
+                  if (context_data_position == bitsPerChar - 1) {
+                    context_data_position = 0;
+                    context_data.push(getCharFromInt(context_data_val));
+                    context_data_val = 0;
+                  } else {
+                    context_data_position++;
+                  }
+                  value = value >> 1;
+                }
+              } else {
+                value = 1;
+                for (i = 0; i < context_numBits; i++) {
+                  context_data_val = (context_data_val << 1) | value;
+                  if (context_data_position == bitsPerChar - 1) {
+                    context_data_position = 0;
+                    context_data.push(getCharFromInt(context_data_val));
+                    context_data_val = 0;
+                  } else {
+                    context_data_position++;
+                  }
+                  value = 0;
+                }
+                value = context_w.charCodeAt(0);
+                for (i = 0; i < 16; i++) {
+                  context_data_val = (context_data_val << 1) | (value & 1);
+                  if (context_data_position == bitsPerChar - 1) {
+                    context_data_position = 0;
+                    context_data.push(getCharFromInt(context_data_val));
+                    context_data_val = 0;
+                  } else {
+                    context_data_position++;
+                  }
+                  value = value >> 1;
+                }
+              }
+              context_enlargeIn--;
+              if (context_enlargeIn == 0) {
+                context_enlargeIn = Math.pow(2, context_numBits);
+                context_numBits++;
+              }
+              delete context_dictionaryToCreate[context_w];
+            } else {
+              value = context_dictionary[context_w];
+              for (i = 0; i < context_numBits; i++) {
+                context_data_val = (context_data_val << 1) | (value & 1);
+                if (context_data_position == bitsPerChar - 1) {
+                  context_data_position = 0;
+                  context_data.push(getCharFromInt(context_data_val));
+                  context_data_val = 0;
+                } else {
+                  context_data_position++;
+                }
+                value = value >> 1;
+              }
+            }
+            context_enlargeIn--;
+            if (context_enlargeIn == 0) {
+              context_enlargeIn = Math.pow(2, context_numBits);
+              context_numBits++;
+            }
+            context_dictionary[context_wc] = context_dictSize++;
+            context_w = String(context_c);
+          }
+        }
+
+        if (context_w !== "") {
+          if (Object.prototype.hasOwnProperty.call(context_dictionaryToCreate, context_w)) {
+            if (context_w.charCodeAt(0) < 256) {
+              for (i = 0; i < context_numBits; i++) {
+                context_data_val = (context_data_val << 1);
+                if (context_data_position == bitsPerChar - 1) {
+                  context_data_position = 0;
+                  context_data.push(getCharFromInt(context_data_val));
+                  context_data_val = 0;
+                } else {
+                  context_data_position++;
+                }
+              }
+              value = context_w.charCodeAt(0);
+              for (i = 0; i < 8; i++) {
+                context_data_val = (context_data_val << 1) | (value & 1);
+                if (context_data_position == bitsPerChar - 1) {
+                  context_data_position = 0;
+                  context_data.push(getCharFromInt(context_data_val));
+                  context_data_val = 0;
+                } else {
+                  context_data_position++;
+                }
+                value = value >> 1;
+              }
+            } else {
+              value = 1;
+              for (i = 0; i < context_numBits; i++) {
+                context_data_val = (context_data_val << 1) | value;
+                if (context_data_position == bitsPerChar - 1) {
+                  context_data_position = 0;
+                  context_data.push(getCharFromInt(context_data_val));
+                  context_data_val = 0;
+                } else {
+                  context_data_position++;
+                }
+                value = 0;
+              }
+              value = context_w.charCodeAt(0);
+              for (i = 0; i < 16; i++) {
+                context_data_val = (context_data_val << 1) | (value & 1);
+                if (context_data_position == bitsPerChar - 1) {
+                  context_data_position = 0;
+                  context_data.push(getCharFromInt(context_data_val));
+                  context_data_val = 0;
+                } else {
+                  context_data_position++;
+                }
+                value = value >> 1;
+              }
+            }
+            context_enlargeIn--;
+            if (context_enlargeIn == 0) {
+              context_enlargeIn = Math.pow(2, context_numBits);
+              context_numBits++;
+            }
+            delete context_dictionaryToCreate[context_w];
+          } else {
+            value = context_dictionary[context_w];
+            for (i = 0; i < context_numBits; i++) {
+              context_data_val = (context_data_val << 1) | (value & 1);
+              if (context_data_position == bitsPerChar - 1) {
+                context_data_position = 0;
+                context_data.push(getCharFromInt(context_data_val));
+                context_data_val = 0;
+              } else {
+                context_data_position++;
+              }
+              value = value >> 1;
+            }
+          }
+          context_enlargeIn--;
+          if (context_enlargeIn == 0) {
+            context_enlargeIn = Math.pow(2, context_numBits);
+            context_numBits++;
+          }
+        }
+
+        value = 2;
+        for (i = 0; i < context_numBits; i++) {
+          context_data_val = (context_data_val << 1) | (value & 1);
+          if (context_data_position == bitsPerChar - 1) {
+            context_data_position = 0;
+            context_data.push(getCharFromInt(context_data_val));
+            context_data_val = 0;
+          } else {
+            context_data_position++;
+          }
+          value = value >> 1;
+        }
+
+        while (true) {
+          context_data_val = (context_data_val << 1);
+          if (context_data_position == bitsPerChar - 1) {
+            context_data.push(getCharFromInt(context_data_val));
+            break;
+          } else {
+            context_data_position++;
+          }
+        }
+        return context_data.join('');
+      },
+      _decompress: function(length, resetValue, getNextValue) {
+        var dictionary = [],
+          next,
+          enlargeIn = 4,
+          dictSize = 4,
+          numBits = 3,
+          entry = "",
+          result = [],
+          i,
+          w,
+          bits, resb, maxpower, power,
+          c,
+          data = { val: getNextValue(0), position: resetValue, index: 1 };
+
+        for (i = 0; i < 3; i += 1) {
+          dictionary[i] = i;
+        }
+
+        bits = 0;
+        maxpower = Math.pow(2, 2);
+        power = 1;
+        while (power != maxpower) {
+          resb = data.val & data.position;
+          data.position >>= 1;
+          if (data.position == 0) {
+            data.position = resetValue;
+            data.val = getNextValue(data.index++);
+          }
+          bits |= (resb > 0 ? 1 : 0) * power;
+          power <<= 1;
+        }
+
+        switch (next = bits) {
+          case 0:
+            bits = 0;
+            maxpower = Math.pow(2, 8);
+            power = 1;
+            while (power != maxpower) {
+              resb = data.val & data.position;
+              data.position >>= 1;
+              if (data.position == 0) {
+                data.position = resetValue;
+                data.val = getNextValue(data.index++);
+              }
+              bits |= (resb > 0 ? 1 : 0) * power;
+              power <<= 1;
+            }
+            c = f(bits);
+            break;
+          case 1:
+            bits = 0;
+            maxpower = Math.pow(2, 16);
+            power = 1;
+            while (power != maxpower) {
+              resb = data.val & data.position;
+              data.position >>= 1;
+              if (data.position == 0) {
+                data.position = resetValue;
+                data.val = getNextValue(data.index++);
+              }
+              bits |= (resb > 0 ? 1 : 0) * power;
+              power <<= 1;
+            }
+            c = f(bits);
+            break;
+          case 2:
+            return "";
+        }
+        dictionary[3] = c;
+        w = c;
+        result.push(c);
+        while (true) {
+          if (data.index > length) {
+            return "";
+          }
+          bits = 0;
+          maxpower = Math.pow(2, numBits);
+          power = 1;
+          while (power != maxpower) {
+            resb = data.val & data.position;
+            data.position >>= 1;
+            if (data.position == 0) {
+              data.position = resetValue;
+              data.val = getNextValue(data.index++);
+            }
+            bits |= (resb > 0 ? 1 : 0) * power;
+            power <<= 1;
+          }
+
+          switch (c = bits) {
+            case 0:
+              bits = 0;
+              maxpower = Math.pow(2, 8);
+              power = 1;
+              while (power != maxpower) {
+                resb = data.val & data.position;
+                data.position >>= 1;
+                if (data.position == 0) {
+                  data.position = resetValue;
+                  data.val = getNextValue(data.index++);
+                }
+                bits |= (resb > 0 ? 1 : 0) * power;
+                power <<= 1;
+              }
+              dictionary[dictSize++] = f(bits);
+              c = dictSize - 1;
+              enlargeIn--;
+              break;
+            case 1:
+              bits = 0;
+              maxpower = Math.pow(2, 16);
+              power = 1;
+              while (power != maxpower) {
+                resb = data.val & data.position;
+                data.position >>= 1;
+                if (data.position == 0) {
+                  data.position = resetValue;
+                  data.val = getNextValue(data.index++);
+                }
+                bits |= (resb > 0 ? 1 : 0) * power;
+                power <<= 1;
+              }
+              dictionary[dictSize++] = f(bits);
+              c = dictSize - 1;
+              enlargeIn--;
+              break;
+            case 2:
+              return result.join('');
+          }
+
+          if (enlargeIn == 0) {
+            enlargeIn = Math.pow(2, numBits);
+            numBits++;
+          }
+
+          if (dictionary[c]) {
+            entry = dictionary[c];
+          } else {
+            if (c === dictSize) {
+              entry = w + w.charAt(0);
+            } else {
+              return null;
+            }
+          }
+          result.push(entry);
+          dictionary[dictSize++] = w + entry.charAt(0);
+          enlargeIn--;
+          w = entry;
+
+          if (enlargeIn == 0) {
+            enlargeIn = Math.pow(2, numBits);
+            numBits++;
+          }
+        }
+      }
+    };
+    return LZString;
+  })();
+</script>
+
+<script>
+  // ==========================================================
+  // СПРАВОЧНИКИ
+  // ==========================================================
+  const MBTI_LIST = [
+    'INTJ','INTP','ENTJ','ENTP',
+    'INFJ','INFP','ENFJ','ENFP',
+    'ISTJ','ISFJ','ESTJ','ESFJ',
+    'ISTP','ISFP','ESTP','ESFP'
+  ];
+
+  const ENNEAGRAM_LIST = [
+    '1w9','1w2','2w1','2w3','3w2','3w4',
+    '4w3','4w5','5w4','5w6','6w5','6w7',
+    '7w6','7w8','8w7','8w9','9w8','9w1'
+  ];
+
+  const PALETTES = [
+    { key: 'pink',     name: 'Розовый Ретро',   dots: ['#ff5fa2', '#ffd1e3', '#241922'] },
+    { key: 'black',    name: 'Чёрный',          dots: ['#e4e4e7', '#1d1d22', '#09090b'] },
+    { key: 'red',      name: 'Красный / Алый',  dots: ['#ef4444', '#3d0e0e', '#1a0505'] },
+    { key: 'burgundy', name: 'Бордовый',        dots: ['#be185d', '#330f1b', '#15050a'] },
+    { key: 'crimson',  name: 'Чёрно-Красный',   dots: ['#dc2626', '#111114', '#08080a'] },
+    { key: 'grunge',   name: 'Тёмный Гранж',    dots: ['#b899d4', '#221f29', '#111013'] },
+    { key: 'lavender', name: 'Лаванда',         dots: ['#8b5cf6', '#e2d7f7', '#1d1729'] },
+    { key: 'midnight', name: 'Тёмно-Синий',     dots: ['#38bdf8', '#162947', '#07101e'] },
+    { key: 'teal',     name: 'Бирюзовый',       dots: ['#14b8a6', '#133e42', '#051c1e'] },
+    { key: 'emerald',  name: 'SpaceHey Зелёный',dots: ['#8dc63f', '#f4f9ec', '#d6e8be'] },
+    { key: 'amber',    name: 'Золотой',         dots: ['#f59e0b', '#3b2d13', '#1f1708'] },
+    { key: 'mono',     name: 'Серый Моно',      dots: ['#3f3f46', '#e4e4e7', '#18181b'] }
+  ];
+
+  function makePlaceholderSVG(title, bg1, bg2, accent) {
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="${bg1}"/>
+          <stop offset="100%" stop-color="${bg2}"/>
+        </linearGradient>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#g)"/>
+      <circle cx="480" cy="80" r="110" fill="${accent}" opacity="0.35"/>
+      <circle cx="110" cy="320" r="140" fill="${accent}" opacity="0.25"/>
+      <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle"
+            fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="32">
+        ${title}
+      </text>
+    </svg>`;
+    return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+  }
+
+  // ==========================================================
+  // ДЕМО-ПЕРСОНАЖИ
+  // ==========================================================
+  const DEFAULT_CHARACTERS = [
+    {
+      id: 'char-1',
+      name: 'Marek • The Crown',
+      subtitle: 'Original Character • Dark Fantasy',
+      quote: '«Всё ещё ждёшь того мальчика, что лазил к тебе на балкон? Он не пережил тебя, предательница»',
+      palette: 'burgundy',
+      avatar: makePlaceholderSVG('MAREK', '#3d1e2e', '#1c0d15', '#be185d'),
+      banner: makePlaceholderSVG('THE CROWN // ARCHIVE', '#2b0a12', '#110308', '#be185d'),
+      mbti: 'INTJ',
+      enneagram: '5w4',
+      alignment: 'Chaotic Neutral',
+      temperament: 'Меланхолик',
+      zodiac: 'Скорпион',
+      loveLang: 'Время вместе',
+      bio: 'Холодный наблюдатель, привыкший просчитывать каждый шаг на три хода вперёд.\n\nНосит старую потёртую куртку, говорит тихо, но каждое слово звучит как приговор. Ненавидит шумные места, но приходит на балкон ровно в полночь.',
+      cw: 'angst, psychological tension, mentions of past betrayal',
+      interests: 'ночные прогулки, винил, чёрный кофе, старые письма, астрономия',
+      established: '2021',
+      gallery: [
+        makePlaceholderSVG('PHOTO 01', '#441422', '#1c060e', '#be185d'),
+        makePlaceholderSVG('PHOTO 02', '#32101b', '#14050a', '#9f1239'),
+        makePlaceholderSVG('PHOTO 03', '#4a1626', '#200811', '#f43f5e'),
+        makePlaceholderSVG('PHOTO 04', '#261017', '#0f0408', '#fb7185')
+      ]
+    },
+    {
+      id: 'char-2',
+      name: 'Уайлдер | C...',
+      subtitle: 'OC • Modern / Drama',
+      quote: '«Твой сводный брат тайно запал на тебя.»',
+      palette: 'midnight',
+      avatar: makePlaceholderSVG('WILDER', '#132c47', '#071426', '#38bdf8'),
+      banner: makePlaceholderSVG('WILDER // 2022', '#0d2138', '#040c18', '#38bdf8'),
+      mbti: 'INFP',
+      enneagram: '4w5',
+      alignment: 'Neutral Good',
+      temperament: 'Интуит / Идеалист',
+      zodiac: 'Рыбы',
+      loveLang: 'Слова поддержки',
+      bio: 'Мягкий, рассеянный художник с острым чувством справедливости. Часто рисует в блокноте людей, которые ему дороги, но боится показать рисунки вслух.',
+      cw: 'family drama, slow burn, emotional hurt/comfort',
+      interests: 'акварель, дождь, пледы, инди-музыка, выпечка',
+      established: '2022',
+      gallery: [
+        makePlaceholderSVG('WILDER 01', '#162e47', '#091524', '#38bdf8'),
+        makePlaceholderSVG('WILDER 02', '#1b243d', '#0a0f1c', '#818cf8')
+      ]
+    },
+    {
+      id: 'char-3',
+      name: 'THE GRIMMS',
+      subtitle: 'OC • Noir Thriller',
+      quote: '«Не следовало заходить так глубоко в лес.»',
+      palette: 'black',
+      avatar: makePlaceholderSVG('GRIMMS', '#222227', '#0c0c0e', '#e4e4e7'),
+      banner: makePlaceholderSVG('DEEP FOREST // NOIR', '#18181b', '#050506', '#a1a1aa'),
+      mbti: 'ISTP',
+      enneagram: '8w9',
+      alignment: 'True Neutral',
+      temperament: 'Флегматик',
+      zodiac: 'Козерог',
+      loveLang: 'Помощь и забота',
+      bio: 'Молчаливый проводник, знающий лес лучше карты. Не задаёт лишних вопросов и никогда не оборачивается первым.',
+      cw: 'dark atmosphere, survival themes',
+      interests: 'старые карты, фонари, тишина, компас, охота',
+      established: '2023',
+      gallery: []
+    },
+    {
+      id: 'char-4',
+      name: 'DBU • Neon Heart',
+      subtitle: 'Cyberpunk / Romance',
+      quote: '«Задира на публике. Подлиза в личке.»',
+      palette: 'crimson',
+      avatar: makePlaceholderSVG('DBU', '#381014', '#160507', '#dc2626'),
+      banner: makePlaceholderSVG('NEON // CRIMSON', '#24090c', '#0c0203', '#ef4444'),
+      mbti: 'ESTP',
+      enneagram: '7w8',
+      alignment: 'Chaotic Good',
+      temperament: 'Холерик',
+      zodiac: 'Лев',
+      loveLang: 'Подарки',
+      bio: 'Громкий, дерзкий, обожает внимание и неон. За показной бравадой прячет куда более уязвимый характер.',
+      cw: 'flirting, rivalry, street action',
+      interests: 'мотоциклы, неон, гонки, энергетики, рок-музыка',
+      established: '2024',
+      gallery: []
+    }
+  ];
+
+  // ==========================================================
+  // СОСТОЯНИЕ
+  // ==========================================================
+  let characters = [];
+  let activeId = null;
+  let currentView = 'profile';
+  let syncBgWithCharacter = true;
+  let currentGalleryDraft = [];
+  let pendingStandaloneHTML = '';
+  let pendingStandaloneBlobUrl = '';
+  let currentShareLink = '';
+  let openedFromShareLink = false;
+
+  // ==========================================================
+  // ЗАГРУЗКА ДАННЫХ И ПРОВЕРКА ССЫЛКИ (#share / #char)
+  // ==========================================================
+  function loadInitialData() {
+    const seedEl = document.getElementById('seed-data');
+    if (seedEl && seedEl.textContent.trim()) {
+      try {
+        const parsed = JSON.parse(seedEl.textContent);
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          characters = parsed;
+          activeId = characters[0].id;
+          return;
+        }
+      } catch (e) {
+        console.warn('Seed parse error', e);
+      }
+    }
+
+    try {
+      const saved = localStorage.getItem('darkmountain_characters_v4');
+      if (saved) {
+        characters = JSON.parse(saved);
+        if (characters.length > 0) {
+          activeId = characters[0].id;
+          return;
+        }
+      }
+    } catch (e) {
+      console.warn('LocalStorage error', e);
+    }
+
+    characters = JSON.parse(JSON.stringify(DEFAULT_CHARACTERS));
+    activeId = characters[0].id;
+    saveToLocalStorage();
+  }
+
+  function saveToLocalStorage() {
+    try {
+      localStorage.setItem('darkmountain_characters_v4', JSON.stringify(characters));
+    } catch (e) {
+      showToast('Память браузера заполнена — используйте «Скачать HTML»');
+    }
+  }
+
+  function checkUrlShareHash() {
+    const hash = location.hash || '';
+    if (!hash || hash.length < 2) return false;
+
+    // 1. Полная ссылка #share=...
+    const sharePrefix = '#share=';
+    if (hash.startsWith(sharePrefix)) {
+      const raw = hash.slice(sharePrefix.length).replace(/_/g, '+');
+      try {
+        const json = LZString.decompressFromEncodedURIComponent(raw);
+        if (json) {
+          const charData = JSON.parse(json);
+          if (charData && charData.name) {
+            const existingIdx = characters.findIndex(c => c.id === charData.id);
+            if (existingIdx !== -1) {
+              characters[existingIdx] = charData;
+            } else {
+              characters.push(charData);
+            }
+            activeId = charData.id;
+            openedFromShareLink = true;
+            saveToLocalStorage();
+            switchView('profile');
+            setTimeout(() => {
+              showToast('🔗 Анкета открыта по ссылке: ' + charData.name);
+            }, 300);
+            return true;
+          }
+        }
+      } catch (e) {
+        console.warn('Share decode error', e);
+        setTimeout(() => showToast('Не удалось декодировать ссылку анкеты'), 300);
+      }
+    }
+
+    // 2. Короткая ссылка #char=...
+    const charPrefix = '#char=';
+    if (hash.startsWith(charPrefix)) {
+      const id = decodeURIComponent(hash.slice(charPrefix.length));
+      const found = characters.find(c => c.id === id);
+      if (found) {
+        activeId = found.id;
+        openedFromShareLink = true;
+        switchView('profile');
+        setTimeout(() => showToast('🔗 Открыта анкета: ' + found.name), 300);
+        return true;
+      }
+    }
+
+    return false;
+  }
+
+  // ==========================================================
+  // СЖАТИЕ ИЗОБРАЖЕНИЙ (для загрузки и для ссылки)
+  // ==========================================================
+  function compressImage(file, maxWidth = 1000, quality = 0.82) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = e => {
+        const img = new Image();
+        img.onload = () => {
+          let w = img.width;
+          let h = img.height;
+          if (w > maxWidth) {
+            h = Math.round((h * maxWidth) / w);
+            w = maxWidth;
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = w;
+          canvas.height = h;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, w, h);
+          resolve(canvas.toDataURL('image/jpeg', quality));
+        };
+        img.onerror = reject;
+        img.src = e.target.result;
+      };
+      reader.onerror = reject;
+      reader.readAsDataURL(file);
+    });
+  }
+
+  function compressDataUrlForShare(dataUrl, maxDim = 280, quality = 0.62) {
+    if (!dataUrl) return Promise.resolve('');
+    if (!dataUrl.startsWith('data:image')) return Promise.resolve(dataUrl);
+    if (dataUrl.startsWith('data:image/svg+xml')) return Promise.resolve(dataUrl);
+
+    return new Promise(resolve => {
+      const img = new Image();
+      img.onload = () => {
+        let w = img.width;
+        let h = img.height;
+        if (w > maxDim || h > maxDim) {
+          if (w > h) {
+            h = Math.round((h * maxDim) / w);
+            w = maxDim;
+          } else {
+            w = Math.round((w * maxDim) / h);
+            h = maxDim;
+          }
+        }
+        const canvas = document.createElement('canvas');
+        canvas.width = w;
+        canvas.height = h;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, w, h);
+        resolve(canvas.toDataURL('image/jpeg', quality));
+      };
+      img.onerror = () => resolve(dataUrl);
+      img.src = dataUrl;
+    });
+  }
+
+  async function buildCompactCharacterForShare(char) {
+    const copy = JSON.parse(JSON.stringify(char));
+    copy.avatar = await compressDataUrlForShare(copy.avatar, 220, 0.65);
+    copy.banner = await compressDataUrlForShare(copy.banner, 520, 0.62);
+    if (Array.isArray(copy.gallery)) {
+      copy.gallery = await Promise.all(
+        copy.gallery.map(img => compressDataUrlForShare(img, 260, 0.6))
+      );
+    }
+    return copy;
+  }
+
+  // ==========================================================
+  // ПАЛИТРЫ
+  // ==========================================================
+  function applyGlobalPalette(paletteKey) {
+    document.documentElement.setAttribute('data-palette', paletteKey || 'pink');
+  }
+
+  function updateGlobalThemeFromActiveChar() {
+    if (!syncBgWithCharacter) return;
+    const char = characters.find(c => c.id === activeId) || characters[0];
+    applyGlobalPalette(char?.palette || 'pink');
+  }
+
+  function handleSyncBgChange() {
+    syncBgWithCharacter = document.getElementById('syncBgCheckbox').checked;
+    if (syncBgWithCharacter) {
+      updateGlobalThemeFromActiveChar();
+    } else {
+      applyGlobalPalette('pink');
+    }
+  }
+
+  // ==========================================================
+  // РЕНДЕР
+  // ==========================================================
+  function renderAll() {
+    document.getElementById('yearSpan').textContent = new Date().getFullYear();
+    document.getElementById('charCount').textContent = characters.length;
+
+    const filterSelect = document.getElementById('mbtiFilter');
+    const currentFilter = filterSelect.value;
+    filterSelect.innerHTML = '<option value="">Все типы MBTI</option>' +
+      MBTI_LIST.map(m => `<option value="${m}">${m}</option>`).join('');
+    filterSelect.value = currentFilter;
+
+    const filtered = currentFilter
+      ? characters.filter(c => c.mbti === currentFilter)
+      : characters;
+
+    if (filtered.length > 0 && !filtered.some(c => c.id === activeId)) {
+      activeId = filtered[0].id;
+    }
+
+    updateGlobalThemeFromActiveChar();
+    renderSidebarList(filtered);
+    renderActiveProfile();
+    renderCatalogGrid(filtered);
+    renderRightInfo();
+  }
+
+  function renderSidebarList(list) {
+    const container = document.getElementById('sidebarCharList');
+    if (!list.length) {
+      container.innerHTML = '<div style="font-size:0.8rem; padding:8px;">Нет персонажей</div>';
+      return;
+    }
+    container.innerHTML = list.map(c => `
+      <div class="char-item ${c.id === activeId ? 'active' : ''}"
+           data-palette="${c.palette || 'pink'}"
+           onclick="selectCharacter('${c.id}')">
+        <img src="${c.avatar || makePlaceholderSVG('?', '#444', '#222', '#fff')}" alt="">
+        <div class="char-item-info">
+          <div class="char-item-name">${escapeHtml(c.name)}</div>
+          <div class="char-item-sub">${escapeHtml(c.mbti || '')} ${c.enneagram ? '• ' + escapeHtml(c.enneagram) : ''}</div>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function renderActiveProfile() {
+    const container = document.getElementById('activeProfileContainer');
+    const char = characters.find(c => c.id === activeId) || characters[0];
+    if (!char) {
+      container.innerHTML = `
+        <div class="panel-box" style="text-align:center; padding:40px;">
+          <h2>Персонажей пока нет</h2>
+          <p style="margin:10px 0;">Нажмите кнопку ниже, чтобы создать первую анкету.</p>
+          <button class="primary" onclick="openEditor()">➕ Добавить персонажа</button>
+        </div>`;
+      return;
+    }
+
+    const badges = [];
+    if (char.mbti) badges.push(`<div class="trait-badge"><span class="tag-label">MBTI</span> ${escapeHtml(char.mbti)}</div>`);
+    if (char.enneagram) badges.push(`<div class="trait-badge"><span class="tag-label">Enneagram</span> ${escapeHtml(char.enneagram)}</div>`);
+    if (char.alignment) badges.push(`<div class="trait-badge"><span class="tag-label">Alignment</span> ${escapeHtml(char.alignment)}</div>`);
+    if (char.temperament) badges.push(`<div class="trait-badge"><span class="tag-label">Темперамент</span> ${escapeHtml(char.temperament)}</div>`);
+    if (char.zodiac) badges.push(`<div class="trait-badge"><span class="tag-label">Зодиак</span> ${escapeHtml(char.zodiac)}</div>`);
+    if (char.loveLang) badges.push(`<div class="trait-badge"><span class="tag-label">Любовь</span> ${escapeHtml(char.loveLang)}</div>`);
+
+    const galleryItems = [...(char.gallery || [])];
+    while (galleryItems.length < 6) galleryItems.push(null);
+
+    const galleryHTML = galleryItems.slice(0, 6).map((imgUrl, idx) => {
+      if (imgUrl) {
+        return `<div class="gallery-slot" onclick="openEditor('${char.id}')" title="Заменить фото">
+                  <img src="${imgUrl}" alt="Фото ${idx + 1}">
+                </div>`;
+      }
+      return `<div class="gallery-slot" onclick="openEditor('${char.id}')" title="Добавить фото">
+                <div class="gallery-empty">+ Фото ${idx + 1}</div>
+              </div>`;
+    }).join('');
+
+    const interestsArr = (char.interests || '').split(',').map(s => s.trim()).filter(Boolean);
+    const interestsHTML = interestsArr.length
+      ? interestsArr.map((item, i) => `
+          <div class="interest-row">
+            <div class="interest-key"># ${i + 1}</div>
+            <div class="interest-val">${escapeHtml(item)}</div>
+          </div>`).join('')
+      : '<div style="font-size:0.82rem; color:var(--text-muted);">Добавьте интересы в редакторе</div>';
+
+    const quickPaletteHTML = PALETTES.map(p => `
+      <span class="swatch-dot ${char.palette === p.key ? 'active' : ''}"
+            style="background:${p.dots[0]};"
+            title="${p.name}"
+            onclick="quickChangePalette('${char.id}', '${p.key}')"></span>
+    `).join('');
+
+    const sharedBannerHTML = openedFromShareLink ? `
+      <div style="background:var(--accent); color:var(--accent-text); padding:8px 16px; font-weight:800; font-size:0.82rem; display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+        <span>🔗 Вы открыли эту анкету по ссылке. Она уже сохранена в вашем архиве.</span>
+        <button onclick="openedFromShareLink=false; renderAll();" style="box-shadow:none; padding:3px 8px; font-size:0.75rem;">Скрыть</button>
+      </div>
+    ` : '';
+
+    container.innerHTML = `
+      <article class="profile-card" data-palette="${char.palette || 'pink'}">
+        ${sharedBannerHTML}
+        <div class="banner-area" style="background-image:url('${char.banner || char.avatar}');">
+          <div class="banner-quote">${escapeHtml(char.quote || '«Цитата персонажа»')}</div>
+        </div>
+
+        <div class="profile-header">
+          <div class="avatar-frame">
+            <img src="${char.avatar}" alt="${escapeHtml(char.name)}">
+          </div>
+          <div class="profile-title-block">
+            <h1 class="profile-name">${escapeHtml(char.name)}</h1>
+            <div class="profile-subtitle">${escapeHtml(char.subtitle || 'Character Profile')}</div>
+            <div class="meta-pills">
+              <span class="pill">📅 Established: ${escapeHtml(char.established || '2024')}</span>
+              ${char.cw ? `<span class="pill">⚠️ CW: ${escapeHtml(char.cw)}</span>` : ''}
+            </div>
+          </div>
+          <div class="profile-actions">
+            <button class="primary" onclick="shareCharacter('${char.id}')">🔗 Копировать ссылку</button>
+            <button onclick="openEditor('${char.id}')">✏️ Редактировать</button>
+            <button onclick="openEditor()">➕ Ещё героя</button>
+          </div>
+        </div>
+
+        <div class="quick-palette-bar">
+          <span style="font-size:0.78rem; font-weight:800;">🎨 Цвет анкеты:</span>
+          ${quickPaletteHTML}
+          <span style="font-size:0.76rem; color:var(--text-muted); margin-left:auto;">
+            ${escapeHtml(PALETTES.find(p => p.key === (char.palette || 'pink'))?.name || 'Розовый')}
+          </span>
+        </div>
+
+        <div class="badges-section">
+          <div style="font-weight:800; font-size:0.84rem; text-transform:uppercase;">✨ Психотип и характеристики:</div>
+          <div class="badges-grid">
+            ${badges.length ? badges.join('') : '<span style="font-size:0.82rem; color:var(--text-muted);">Нажмите «Редактировать», чтобы выбрать MBTI, Иннеаграмму и др.</span>'}
+          </div>
+        </div>
+
+        <div class="profile-body">
+          <div style="display:flex; flex-direction:column; gap:12px;">
+            <div class="section-block">
+              <div class="section-heading">📖 About / О персонаже</div>
+              <div class="bio-text">${escapeHtml(char.bio || 'Описание пока не заполнено.')}</div>
+            </div>
+
+            <div class="section-block">
+              <div class="section-heading">🌿 Интересы и детали</div>
+              <div class="interests-list">${interestsHTML}</div>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:12px;">
+            <div class="section-block">
+              <div class="section-heading">🖼 Галерея / Friend Space</div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-bottom:6px;">
+                Нажмите на слот, чтобы загрузить своё фото
+              </div>
+              <div class="gallery-grid">${galleryHTML}</div>
+            </div>
+
+            <div class="section-block">
+              <div class="section-heading">💬 Заметка / Blurb</div>
+              <p style="font-size:0.85rem; font-style:italic;">
+                «${escapeHtml(char.quote || '')}»
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function quickChangePalette(charId, paletteKey) {
+    const char = characters.find(c => c.id === charId);
+    if (!char) return;
+    char.palette = paletteKey;
+    saveToLocalStorage();
+    renderAll();
+    showToast('Палитра изменена: ' + (PALETTES.find(p => p.key === paletteKey)?.name || paletteKey));
+  }
+
+  function renderCatalogGrid(list) {
+    const container = document.getElementById('catalogView');
+    if (!list.length) {
+      container.innerHTML = '<div style="padding:20px;">Персонажи не найдены.</div>';
+      return;
+    }
+    container.innerHTML = list.map(c => `
+      <div class="catalog-card" data-palette="${c.palette || 'pink'}"
+           onclick="selectCharacter('${c.id}', true)">
+        <button class="catalog-share-btn" title="Скопировать ссылку"
+                onclick="event.stopPropagation(); shareCharacter('${c.id}')">🔗</button>
+        <img src="${c.avatar}" alt="">
+        <div class="catalog-card-body">
+          <div style="font-weight:900; font-size:1rem; color:var(--accent);">${escapeHtml(c.name)}</div>
+          <div style="font-size:0.76rem; color:var(--text-muted);">${escapeHtml(c.mbti || '')} ${c.enneagram ? '• ' + escapeHtml(c.enneagram) : ''}</div>
+          <div class="catalog-card-quote">${escapeHtml(c.quote || '')}</div>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function renderRightInfo() {
+    const box = document.getElementById('rightInfoPanel');
+    const char = characters.find(c => c.id === activeId) || characters[0];
+    if (!char) {
+      box.innerHTML = '<div class="panel-title">Информер</div><p style="font-size:0.82rem;">Нет данных</p>';
+      return;
+    }
+
+    box.setAttribute('data-palette', char.palette || 'pink');
+    box.innerHTML = `
+      <div class="panel-title">📌 Информер героя</div>
+      <div style="font-size:0.85rem; display:flex; flex-direction:column; gap:6px;">
+        <div><b>Имя:</b> ${escapeHtml(char.name)}</div>
+        <div><b>MBTI:</b> ${escapeHtml(char.mbti || '—')}</div>
+        <div><b>Иннеаграмма:</b> ${escapeHtml(char.enneagram || '—')}</div>
+        <div><b>Мировоззрение:</b> ${escapeHtml(char.alignment || '—')}</div>
+        <div><b>Темперамент:</b> ${escapeHtml(char.temperament || '—')}</div>
+        <div><b>Зодиак:</b> ${escapeHtml(char.zodiac || '—')}</div>
+        <div><b>Любовь:</b> ${escapeHtml(char.loveLang || '—')}</div>
+      </div>
+      <hr style="border:none; border-top:2px dashed var(--border-dark); margin:4px 0;">
+      <button class="primary" onclick="shareCharacter('${char.id}')" style="justify-content:center;">🔗 Поделиться ссылкой</button>
+      <button onclick="openEditor('${char.id}')" style="justify-content:center;">✏️ Изменить анкету</button>
+    `;
+  }
+
+  // ==========================================================
+  // НАВИГАЦИЯ
+  // ==========================================================
+  function selectCharacter(id, openProfileView = false) {
+    activeId = id;
+    if (openProfileView) switchView('profile');
+    renderAll();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function switchView(view) {
+    currentView = view;
+    document.getElementById('profileView').classList.toggle('hidden', view !== 'profile');
+    document.getElementById('catalogView').classList.toggle('hidden', view !== 'catalog');
+    document.getElementById('tabProfile').classList.toggle('active', view === 'profile');
+    document.getElementById('tabCatalog').classList.toggle('active', view === 'catalog');
+  }
+
+  // ==========================================================
+  // ШАРИНГ ССЫЛКОЙ НА АНКЕТУ
+  // ==========================================================
+  async function shareCharacter(charId) {
+    const char = characters.find(c => c.id === charId);
+    if (!char) return;
+
+    showToast('Готовим ссылку...');
+    const compact = await buildCompactCharacterForShare(char);
+    const json = JSON.stringify(compact);
+    const encoded = LZString.compressToEncodedURIComponent(json).replace(/\+/g, '_');
+
+    const base = location.href.split('#')[0];
+    currentShareLink = base + '#share=' + encoded;
+
+    const output = document.getElementById('shareLinkOutput');
+    output.value = currentShareLink;
+
+    const localWarn = document.getElementById('shareLocalWarning');
+    const sizeWarn = document.getElementById('shareSizeWarning');
+
+    if (location.protocol === 'file:') {
+      localWarn.classList.remove('hidden');
+    } else {
+      localWarn.classList.add('hidden');
+    }
+
+    if (currentShareLink.length > 28000) {
+      sizeWarn.classList.remove('hidden');
+    } else {
+      sizeWarn.classList.add('hidden');
+    }
+
+    document.getElementById('shareModal').classList.add('open');
+
+    // Автоматически копируем в буфер при возможности
+    try {
+      await navigator.clipboard.writeText(currentShareLink);
+      showToast('🔗 Ссылка скопирована в буфер!');
+    } catch (e) {
+      // Если браузер запретил автокопирование, пользователь скопирует из поля
+    }
+  }
+
+  function closeShareModal() {
+    document.getElementById('shareModal').classList.remove('open');
+  }
+
+  async function copyShareLink() {
+    const output = document.getElementById('shareLinkOutput');
+    if (!output.value) return;
+    try {
+      await navigator.clipboard.writeText(output.value);
+      showToast('📋 Ссылка скопирована!');
+    } catch (e) {
+      output.select();
+      document.execCommand('copy');
+      showToast('📋 Ссылка скопирована!');
+    }
+  }
+
+  async function copyShortShareLink() {
+    if (!activeId) return;
+    const base = location.href.split('#')[0];
+    const shortLink = base + '#char=' + encodeURIComponent(activeId);
+    try {
+      await navigator.clipboard.writeText(shortLink);
+      showToast('🔖 Короткая ссылка скопирована!');
+    } catch (e) {
+      document.getElementById('shareLinkOutput').value = shortLink;
+      showToast('Короткая ссылка вставлена в поле');
+    }
+  }
+
+  function openShareLinkPreview() {
+    if (!currentShareLink) return;
+    window.open(currentShareLink, '_blank');
+  }
+
+  // ==========================================================
+  // РЕДАКТОР ПЕРСОНАЖА
+  // ==========================================================
+  function renderPaletteSelector(selectedKey) {
+    const grid = document.getElementById('paletteSelectorGrid');
+    const hidden = document.getElementById('fPalette');
+    hidden.value = selectedKey || 'pink';
+
+    grid.innerHTML = PALETTES.map(p => `
+      <div class="palette-option ${p.key === hidden.value ? 'selected' : ''}"
+           onclick="selectPaletteInEditor('${p.key}')">
+        <div class="palette-dots">
+          <span style="background:${p.dots[0]}"></span>
+          <span style="background:${p.dots[1]}"></span>
+          <span style="background:${p.dots[2]}"></span>
+        </div>
+        <div>${p.name}</div>
+      </div>
+    `).join('');
+  }
+
+  function selectPaletteInEditor(key) {
+    renderPaletteSelector(key);
+  }
+
+  function renderChipSelector(containerId, items, hiddenInputId) {
+    const container = document.getElementById(containerId);
+    const hidden = document.getElementById(hiddenInputId);
+    const selectedVal = hidden.value;
+
+    container.innerHTML = items.map(item => `
+      <div class="chip-opt ${item === selectedVal ? 'selected' : ''}"
+           onclick="selectChip('${containerId}', '${hiddenInputId}', '${item}')">
+        ${item}
+      </div>
+    `).join('');
+  }
+
+  function selectChip(containerId, hiddenInputId, value) {
+    const hidden = document.getElementById(hiddenInputId);
+    hidden.value = (hidden.value === value) ? '' : value;
+    const items = containerId === 'mbtiSelector' ? MBTI_LIST : ENNEAGRAM_LIST;
+    renderChipSelector(containerId, items, hiddenInputId);
+  }
+
+  function renderGalleryUploadGrid() {
+    const grid = document.getElementById('galleryUploadGrid');
+    const slots = [...currentGalleryDraft];
+    while (slots.length < 6) slots.push('');
+
+    grid.innerHTML = slots.slice(0, 6).map((img, idx) => `
+      <div style="border:2px solid var(--border-dark); border-radius:8px; padding:6px; background:var(--bg-input); display:flex; flex-direction:column; gap:5px; align-items:center;">
+        ${img
+          ? `<img src="${img}" style="width:100%; aspect-ratio:1; object-fit:cover; border-radius:6px; border:1px solid var(--border-dark);">`
+          : `<div style="width:100%; aspect-ratio:1; display:flex; align-items:center; justify-content:center; background:var(--bg-card); border-radius:6px; font-size:0.75rem;">Слот ${idx + 1}</div>`
+        }
+        <div style="display:flex; gap:4px; width:100%; justify-content:center; flex-wrap:wrap;">
+          <label class="file-label" style="padding:4px 7px; font-size:0.72rem; box-shadow:none; min-height:28px;">
+            Выбрать
+            <input type="file" accept="image/*" class="hidden" onchange="handleGalleryUpload(event, ${idx})">
+          </label>
+          ${img ? `<button type="button" style="padding:4px 7px; font-size:0.72rem; box-shadow:none; min-height:28px;" onclick="removeGallerySlot(${idx})">✕</button>` : ''}
+        </div>
+      </div>
+    `).join('');
+  }
+
+  async function handleGalleryUpload(event, idx) {
+    const file = event.target.files[0];
+    if (!file) return;
+    const dataUrl = await compressImage(file, 800, 0.8);
+    currentGalleryDraft[idx] = dataUrl;
+    renderGalleryUploadGrid();
+  }
+
+  function removeGallerySlot(idx) {
+    currentGalleryDraft[idx] = '';
+    renderGalleryUploadGrid();
+  }
+
+  function openEditor(id = null) {
+    const modal = document.getElementById('editorModal');
+    const char = id ? characters.find(c => c.id === id) : null;
+
+    document.getElementById('modalTitle').textContent = char
+      ? `✏️ Редактирование: ${char.name}`
+      : '✨ Новая анкета персонажа';
+
+    document.getElementById('editId').value = char ? char.id : '';
+    document.getElementById('deleteBtn').style.display = char ? 'inline-flex' : 'none';
+
+    document.getElementById('fName').value = char ? char.name : '';
+    document.getElementById('fSubtitle').value = char ? (char.subtitle || '') : '';
+    document.getElementById('fQuote').value = char ? (char.quote || '') : '';
+    document.getElementById('fAvatar').value = char ? (char.avatar || '') : '';
+    document.getElementById('fBanner').value = char ? (char.banner || '') : '';
+    document.getElementById('fMbti').value = char ? (char.mbti || '') : '';
+    document.getElementById('fEnneagram').value = char ? (char.enneagram || '') : '';
+    document.getElementById('fAlignment').value = char ? (char.alignment || '') : '';
+    document.getElementById('fTemperament').value = char ? (char.temperament || '') : '';
+    document.getElementById('fZodiac').value = char ? (char.zodiac || '') : '';
+    document.getElementById('fLoveLang').value = char ? (char.loveLang || '') : '';
+    document.getElementById('fBio').value = char ? (char.bio || '') : '';
+    document.getElementById('fCw').value = char ? (char.cw || '') : '';
+    document.getElementById('fInterests').value = char ? (char.interests || '') : '';
+    document.getElementById('fEstablished').value = char ? (char.established || '2024') : '';
+
+    document.getElementById('avatarPreview').src = char?.avatar || makePlaceholderSVG('AVATAR', '#444', '#222', '#fff');
+    document.getElementById('bannerPreview').src = char?.banner || makePlaceholderSVG('BANNER', '#333', '#111', '#fff');
+
+    currentGalleryDraft = char ? [...(char.gallery || [])] : [];
+    renderGalleryUploadGrid();
+    renderPaletteSelector(char ? (char.palette || 'pink') : 'pink');
+    renderChipSelector('mbtiSelector', MBTI_LIST, 'fMbti');
+    renderChipSelector('enneagramSelector', ENNEAGRAM_LIST, 'fEnneagram');
+
+    modal.classList.add('open');
+  }
+
+  function closeEditor() {
+    document.getElementById('editorModal').classList.remove('open');
+  }
+
+  async function handleImageUpload(event, type) {
+    const file = event.target.files[0];
+    if (!file) return;
+    const dataUrl = await compressImage(file, type === 'banner' ? 1200 : 600, 0.82);
+    if (type === 'avatar') {
+      document.getElementById('fAvatar').value = dataUrl;
+      document.getElementById('avatarPreview').src = dataUrl;
+    } else {
+      document.getElementById('fBanner').value = dataUrl;
+      document.getElementById('bannerPreview').src = dataUrl;
+    }
+  }
+
+  function clearImage(type) {
+    if (type === 'avatar') {
+      document.getElementById('fAvatar').value = '';
+      document.getElementById('avatarPreview').src = makePlaceholderSVG('AVATAR', '#444', '#222', '#fff');
+    } else {
+      document.getElementById('fBanner').value = '';
+      document.getElementById('bannerPreview').src = makePlaceholderSVG('BANNER', '#333', '#111', '#fff');
+    }
+  }
+
+  function saveCharacter() {
+    const name = document.getElementById('fName').value.trim();
+    if (!name) {
+      showToast('Введите имя персонажа!');
+      return;
+    }
+
+    const editId = document.getElementById('editId').value;
+    const avatar = document.getElementById('fAvatar').value || makePlaceholderSVG(name.slice(0, 8), '#3a243b', '#1a0f1c', '#ff8ec4');
+    const banner = document.getElementById('fBanner').value || avatar;
+
+    const payload = {
+      id: editId || ('char-' + Date.now()),
+      name,
+      subtitle: document.getElementById('fSubtitle').value.trim(),
+      quote: document.getElementById('fQuote').value.trim(),
+      palette: document.getElementById('fPalette').value || 'pink',
+      avatar,
+      banner,
+      mbti: document.getElementById('fMbti').value,
+      enneagram: document.getElementById('fEnneagram').value,
+      alignment: document.getElementById('fAlignment').value,
+      temperament: document.getElementById('fTemperament').value,
+      zodiac: document.getElementById('fZodiac').value,
+      loveLang: document.getElementById('fLoveLang').value,
+      bio: document.getElementById('fBio').value.trim(),
+      cw: document.getElementById('fCw').value.trim(),
+      interests: document.getElementById('fInterests').value.trim(),
+      established: document.getElementById('fEstablished').value.trim() || '2024',
+      gallery: currentGalleryDraft.filter(Boolean)
+    };
+
+    if (editId) {
+      const idx = characters.findIndex(c => c.id === editId);
+      if (idx !== -1) characters[idx] = payload;
+    } else {
+      characters.push(payload);
+    }
+
+    activeId = payload.id;
+    saveToLocalStorage();
+    renderAll();
+    closeEditor();
+    showToast('Анкета сохранена!');
+  }
+
+  function deleteCurrentChar() {
+    const editId = document.getElementById('editId').value;
+    if (!editId) return;
+    if (!confirm('Точно удалить этого персонажа?')) return;
+
+    characters = characters.filter(c => c.id !== editId);
+    if (activeId === editId) {
+      activeId = characters.length ? characters[0].id : null;
+    }
+    saveToLocalStorage();
+    renderAll();
+    closeEditor();
+    showToast('Персонаж удалён');
+  }
+
+  // ==========================================================
+  // ЭКСПОРТ / ИМПОРТ / СКАЧАТЬ HTML
+  // ==========================================================
+  function exportJSON() {
+    const blob = new Blob([JSON.stringify(characters, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'characters-backup.json';
+    a.click();
+  }
+
+  function importJSON(event) {
+    const file = event.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = e => {
+      try {
+        const data = JSON.parse(e.target.result);
+        if (Array.isArray(data) && data.length > 0) {
+          characters = data;
+          activeId = characters[0].id;
+          saveToLocalStorage();
+          renderAll();
+          showToast('Персонажи загружены!');
+        } else {
+          showToast('Неверный формат файла');
+        }
+      } catch (err) {
+        showToast('Ошибка чтения JSON');
+      }
+    };
+    reader.readAsText(file);
+  }
+
+  function buildStandaloneHTML() {
+    const clone = document.documentElement.cloneNode(true);
+    clone.querySelectorAll('.modal-backdrop.open').forEach(el => el.classList.remove('open'));
+
+    const profView = clone.querySelector('#profileView');
+    const catView = clone.querySelector('#catalogView');
+    if (profView) profView.classList.remove('hidden');
+    if (catView) catView.classList.add('hidden');
+
+    ['sidebarCharList', 'activeProfileContainer', 'catalogView', 'rightInfoPanel',
+     'galleryUploadGrid', 'mbtiSelector', 'enneagramSelector', 'paletteSelectorGrid',
+     'shareLinkOutput'
+    ].forEach(id => {
+      const el = clone.querySelector('#' + id);
+      if (el) {
+        if (el.tagName === 'TEXTAREA') el.value = '';
+        else el.innerHTML = '';
+      }
+    });
+
+    const filter = clone.querySelector('#mbtiFilter');
+    if (filter) filter.innerHTML = '<option value="">Все типы MBTI</option>';
+
+    const oldSeed = clone.querySelector('#seed-data');
+    if (oldSeed) oldSeed.remove();
+
+    const seedTag = document.createElement('script');
+    seedTag.id = 'seed-data';
+    seedTag.type = 'application/json';
+    seedTag.textContent = JSON.stringify(characters).replace(/<\//g, '<\\/');
+    clone.querySelector('body').appendChild(seedTag);
+
+    return '<!DOCTYPE html>\n' + clone.outerHTML;
+  }
+
+  function downloadStandaloneHTML() {
+    pendingStandaloneHTML = buildStandaloneHTML();
+    if (pendingStandaloneBlobUrl) URL.revokeObjectURL(pendingStandaloneBlobUrl);
+    const blob = new Blob([pendingStandaloneHTML], { type: 'text/html;charset=utf-8' });
+    pendingStandaloneBlobUrl = URL.createObjectURL(blob);
+    document.getElementById('saveModal').classList.add('open');
+  }
+
+  function closeSaveModal() {
+    document.getElementById('saveModal').classList.remove('open');
+  }
+
+  function triggerHTMLDownload() {
+    if (!pendingStandaloneHTML) pendingStandaloneHTML = buildStandaloneHTML();
+    if (!pendingStandaloneBlobUrl) {
+      const blob = new Blob([pendingStandaloneHTML], { type: 'text/html;charset=utf-8' });
+      pendingStandaloneBlobUrl = URL.createObjectURL(blob);
+    }
+    const a = document.createElement('a');
+    a.href = pendingStandaloneBlobUrl;
+    a.download = 'my-character-site.html';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    showToast('Файл my-character-site.html скачивается...');
+  }
+
+  function openStandalonePreview() {
+    if (!pendingStandaloneBlobUrl) {
+      const blob = new Blob([pendingStandaloneHTML], { type: 'text/html;charset=utf-8' });
+      pendingStandaloneBlobUrl = URL.createObjectURL(blob);
+    }
+    window.open(pendingStandaloneBlobUrl, '_blank');
+  }
+
+  async function copyStandaloneCode() {
+    try {
+      await navigator.clipboard.writeText(pendingStandaloneHTML || buildStandaloneHTML());
+      showToast('HTML-код скопирован в буфер!');
+    } catch (e) {
+      showToast('Не удалось скопировать автоматически');
+    }
+  }
+
+  // ==========================================================
+  // ВСПОМОГАТЕЛЬНЫЕ
+  // ==========================================================
+  let toastTimer = null;
+  function showToast(msg) {
+    const box = document.getElementById('toastBox');
+    box.textContent = msg;
+    box.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => box.classList.remove('show'), 2800);
+  }
+
+  function escapeHtml(str) {
+    if (!str) return '';
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  // ==========================================================
+  // СТАРТ
+  // ==========================================================
+  window.addEventListener('DOMContentLoaded', () => {
+    loadInitialData();
+    checkUrlShareHash();
+    renderAll();
+  });
+
+  window.addEventListener('hashchange', () => {
+    if (checkUrlShareHash()) {
+      renderAll();
+    }
+  });
+</script>
+</body>
+</html>
